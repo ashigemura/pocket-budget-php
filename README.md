@@ -8,7 +8,7 @@
 </p>
 
 ## デモ
-ブラウザから実際に操作できます   
+ブラウザから実際に操作できます  
 https://www.ashigemura.x10.network
 
 ## 概要
@@ -20,7 +20,7 @@ https://www.ashigemura.x10.network
 **「スマホからでも直感的に入力でき、即座に合計金額が計算される」**  
 という効率化（DXの第一歩）をテーマに制作しました。
 
-## こだわったポイント
+## 主な実装ポイント
 - **直感的なUI/UX**  
   Bootstrapを活用し、一目で現在の残高がわかるカード型ダッシュボードを採用
 - **保守性の向上**  
@@ -45,4 +45,4 @@ https://www.ashigemura.x10.network
 3. データベースの接続情報は `.gitignore` を利用して非公開にしています。
 
 ## ポートフォリオ
-https://my-portfolio-eight-cyan-35.vercel.app/
+https://portfolio-site-lilac-one.vercel.app/
