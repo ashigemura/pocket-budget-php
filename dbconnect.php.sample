@@ -1,0 +1,22 @@
+<?php
+
+// 設定値
+$host = 'localhost';
+$dbname = 'zzccfbbe_db';
+$user = 'zzccfbbe_user';
+$pass = '';
+
+// DSN
+$dsn = "mysql:dbname={$dbname};host={$host};charset=utf8";
+
+try {
+  $pdo = new PDO($dsn, $user, $pass, [
+    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+    PDO::ATTR_EMULATE_PREPARES => false,
+  ]);
+
+} catch (PDOException $e) {
+  error_log($e->getMessage()); 
+  exit('ただいまシステムに問題が発生しています。後ほど再度お試しください。');
+}
